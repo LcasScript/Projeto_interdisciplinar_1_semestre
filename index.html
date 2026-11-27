@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4a2d22">
+  <meta name="description" content="Conheça os cookies artesanais do Matheus. Confira o cardápio e consulte pedidos, disponibilidade e entregas pelo WhatsApp.">
+  <title>Cookies do Matheus | Cookies artesanais</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#inicio" aria-label="Cookies do Matheus - início">
+      <span class="logo-icon" aria-hidden="true">🍪</span> Cookies do Matheus
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Abrir menu"
+            aria-expanded="false" aria-controls="menu-principal">
+      <span aria-hidden="true">☰</span>
+    </button>
+
+    <nav class="nav" id="menu-principal" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#entregas">Entregas</a>
+      <a href="#contato">Contato</a>
+      <a class="nav-cta" href="https://wa.me/5519999276237" target="_blank" rel="noopener noreferrer">
+        Peça pelo WhatsApp
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="eyebrow">FEITOS COM CARINHO, ASSADOS NA HORA</span>
+        <h1>Um cookie quentinho muda o <span>seu dia.</span></h1>
+        <p>Cookies artesanais, preparados com ingredientes selecionados e aquele toque caseiro que transforma qualquer momento em algo especial.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#cardapio">Conheça nosso cardápio</a>
+          <a class="button button-outline" href="https://wa.me/5519999276237" target="_blank" rel="noopener noreferrer">Fale com a gente</a>
+        </div>
+        <p class="hero-note">♡ Produção artesanal • Sabor de verdade</p>
+      </div>
+
+      <div class="hero-image">
+        <img src="imagens/cookie1.jpg" alt="Cookie artesanal com gotas de chocolate" fetchpriority="high">
+        <div class="floating-note">
+          <strong>Feito para você</strong>
+          <span>Um carinho em cada mordida.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="cardapio">
+      <div class="section-heading">
+        <span class="eyebrow">ESCOLHA SEU FAVORITO</span>
+        <h2>Nosso <span>cardápio</span></h2>
+        <p>Receitas saborosas para adoçar seu dia.</p>
+      </div>
+
+      <div class="cookie-grid">
+        <article class="cookie-card">
+          <img src="imagens/cookie1.jpg" alt="Cookie tradicional de chocolate" loading="lazy">
+          <div class="cookie-info">
+            <div class="cookie-title">
+              <h3>Cookie de chocolate</h3>
+              <strong>R$ 8,00</strong>
+            </div>
+            <p>Massa amanteigada com generosas gotas de chocolate ao leite.</p>
+            <a class="order-link" href="https://wa.me/5519999276237?text=Ol%C3%A1%21%20Quero%20pedir%20o%20cookie%20tradicional%20de%20chocolate." target="_blank" rel="noopener noreferrer">
+              Quero esse <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="cookie-card">
+          <img src="imagens/Cookie2.jpg" alt="Cookie Double Chocolate" loading="lazy">
+          <div class="cookie-info">
+            <div class="cookie-title">
+              <h3>Double chocolate</h3>
+              <strong>R$ 10,00</strong>
+            </div>
+            <p>Para os chocólatras: massa de chocolate com pedaços de chocolate.</p>
+            <a class="order-link" href="https://wa.me/5519999276237?text=Ol%C3%A1%21%20Quero%20pedir%20o%20cookie%20Double%20Chocolate." target="_blank" rel="noopener noreferrer">
+              Quero esse <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="cookie-card">
+          <img src="imagens/cookie3.jpg" alt="Cookie Red Velvet com gotas de chocolate branco" loading="lazy">
+          <div class="cookie-info">
+            <div class="cookie-title">
+              <h3>Red velvet</h3>
+              <strong>R$ 10,00</strong>
+            </div>
+            <p>Cookie macio com sabor delicado e gotas de chocolate branco.</p>
+            <a class="order-link" href="https://wa.me/5519999276237?text=Ol%C3%A1%21%20Quero%20pedir%20o%20cookie%20Red%20Velvet." target="_blank" rel="noopener noreferrer">
+              Quero esse <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <p class="menu-observation">Sabores, preços e disponibilidade podem ser confirmados diretamente com o proprietário pelo WhatsApp.</p>
+    </section>
+
+    <section class="about-section section" id="sobre">
+      <div class="about-photo">
+        <img src="imagens/Cookie2.jpg" alt="Cookie artesanal preparado para divulgação" loading="lazy">
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow">SOBRE O NEGÓCIO</span>
+        <h2>Cookies do <span>Matheus</span></h2>
+        <p>Este site foi desenvolvido para apresentar os cookies artesanais do Matheus e ajudar o negócio a alcançar novos clientes.</p>
+        <p>Aqui você pode conhecer as opções disponíveis e entrar em contato para tirar dúvidas ou combinar seu pedido.</p>
+        <a class="text-link" href="#cardapio">Conheça o cardápio ↗</a>
+      </div>
+    </section>
+
+    <section class="delivery-section section" id="entregas">
+      <div class="delivery-content">
+        <span class="eyebrow">INFORMAÇÕES IMPORTANTES</span>
+        <h2>Como funcionam os <span>pedidos e entregas?</span></h2>
+        <p>Os pedidos são combinados diretamente com o proprietário pelo WhatsApp. Consulte os sabores disponíveis, os valores, os prazos e as condições de entrega conforme sua localização.</p>
+        <a class="button button-primary" href="https://wa.me/5519999276237?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20de%20entrega." target="_blank" rel="noopener noreferrer">Consultar pelo WhatsApp</a>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contato">
+      <div class="contact-box">
+        <span class="eyebrow">VAMOS ADOÇAR SEU DIA?</span>
+        <h2>Seu próximo cookie está <span>a uma mensagem de distância.</span></h2>
+        <p>Entre em contato para consultar sabores, valores, disponibilidade e combinar seu pedido.</p>
+        <a class="button button-light" href="https://wa.me/5519999276237" target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp ↗</a>
+
+        <div class="contact-details">
+          <div>
+            <span>WHATSAPP</span>
+            <strong>+55 (19) 99927-6237</strong>
+          </div>
+          <div>
+            <span>ATENDIMENTO</span>
+            <strong>Consulte os horários pelo WhatsApp</strong>
+          </div>
+          <div>
+            <span>LOCALIZAÇÃO</span>
+            <strong>Araras – SP</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#inicio">🍪 Cookies do Matheus</a>
+    <p>Cookies artesanais feitos com carinho.</p>
+    <small>© <span id="year"></span> Cookies do Matheus. Todos os direitos reservados.</small>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5519999276237"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Fale conosco pelo WhatsApp">☏</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
